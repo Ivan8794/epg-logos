@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30 22:04:14",
+ "updated": "2026-12-02 05:39:50",
  "timezone": "UTC+8",
  "epg": [
   "https://myeth-epg.github.io/public/epg.a.xml"
  ],
  "base_url": "https://ivan8794.github.io/epg-logos/logos/",
- "count": 1897,
+ "count": 1891,
  "logos": [
   {
    "name": "[TW-I] 01 TAIWAN PLUS+",
@@ -2312,6 +2312,15 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/愛爾達體育精選台.png"
   },
   {
+   "name": "[TW-I] 275 三立綜合",
+   "file": "logos/[TW-I] 275 三立綜合.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-I%5D%20275%20%E4%B8%89%E7%AB%8B%E7%B6%9C%E5%90%88.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BTW-I%5D%20275%20%E4%B8%89%E7%AB%8B%E7%B6%9C%E5%90%88.png",
+   "group": "TW-I",
+   "channel_id": "pw.TW.三立綜合.mod",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/三立綜合台.png"
+  },
+  {
    "name": "[TW-II] 1508 中央氣象署影音頻道",
    "file": "logos/[TW-II] 1508 中央氣象署影音頻道.png",
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-II%5D%201508%20%E4%B8%AD%E5%A4%AE%E6%B0%A3%E8%B1%A1%E7%BD%B2%E5%BD%B1%E9%9F%B3%E9%A0%BB%E9%81%93.png",
@@ -3347,15 +3356,6 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/愛爾達日韓台.png"
   },
   {
-   "name": "[TW-II] 2089 Hami體育1台",
-   "file": "logos/[TW-II] 2089 Hami體育1台.png",
-   "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-II%5D%202089%20Hami%E9%AB%94%E8%82%B21%E5%8F%B0.png",
-   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BTW-II%5D%202089%20Hami%E9%AB%94%E8%82%B21%E5%8F%B0.png",
-   "group": "TW-II",
-   "channel_id": "hami.Hami體育1台",
-   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/Hami體育1台.png"
-  },
-  {
    "name": "[TW-II] 2090 Hami體育3台",
    "file": "logos/[TW-II] 2090 Hami體育3台.png",
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-II%5D%202090%20Hami%E9%AB%94%E8%82%B23%E5%8F%B0.png",
@@ -3509,22 +3509,22 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/台視新聞台.png"
   },
   {
-   "name": "[TW-III] 105 東森購物2台",
-   "file": "logos/[TW-III] 105 東森購物2台.png",
-   "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-III%5D%20105%20%E6%9D%B1%E6%A3%AE%E8%B3%BC%E7%89%A92%E5%8F%B0.png",
-   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BTW-III%5D%20105%20%E6%9D%B1%E6%A3%AE%E8%B3%BC%E7%89%A92%E5%8F%B0.png",
-   "group": "TW-III",
-   "channel_id": "pw.TW.東森購物2.mod",
-   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/東森購物2台.png"
-  },
-  {
-   "name": "[TW-III] 109 Smart News台",
-   "file": "logos/[TW-III] 109 Smart News台.png",
-   "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-III%5D%20109%20Smart%20News%E5%8F%B0.png",
-   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BTW-III%5D%20109%20Smart%20News%E5%8F%B0.png",
+   "name": "[TW-III] 107 Smart News台",
+   "file": "logos/[TW-III] 107 Smart News台.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-III%5D%20107%20Smart%20News%E5%8F%B0.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BTW-III%5D%20107%20Smart%20News%E5%8F%B0.png",
    "group": "TW-III",
    "channel_id": "0",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/SmartNews台.png"
+  },
+  {
+   "name": "[TW-III] 109 東森購物2台",
+   "file": "logos/[TW-III] 109 東森購物2台.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-III%5D%20109%20%E6%9D%B1%E6%A3%AE%E8%B3%BC%E7%89%A92%E5%8F%B0.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BTW-III%5D%20109%20%E6%9D%B1%E6%A3%AE%E8%B3%BC%E7%89%A92%E5%8F%B0.png",
+   "group": "TW-III",
+   "channel_id": "pw.TW.東森購物2.mod",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/東森購物2台.png"
   },
   {
    "name": "[TW-III] 111 CNEX紀實頻道",
@@ -6016,7 +6016,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BmyTV%20SUPER%5D%20204%20%E4%B8%AD%E5%9C%8B%E9%9B%BB%E5%BD%B1%E9%A0%BB%E9%81%93.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BmyTV%20SUPER%5D%20204%20%E4%B8%AD%E5%9C%8B%E9%9B%BB%E5%BD%B1%E9%A0%BB%E9%81%93.png",
    "group": "HK-I",
-   "channel_id": "pw.HK.中國電影頻道.tvb",
+   "channel_id": "mytvsuper.中國電影頻道",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/中國電影頻道.png"
   },
   {
@@ -6178,7 +6178,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BmyTV%20SUPER%5D%20901%20myTV%20SUPER%E7%9B%B4%E6%92%AD%E8%B6%B3%E7%90%832%E5%8F%B0.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BmyTV%20SUPER%5D%20901%20myTV%20SUPER%E7%9B%B4%E6%92%AD%E8%B6%B3%E7%90%832%E5%8F%B0.png",
    "group": "HK-I",
-   "channel_id": "pw.HK.mytv.super直播足球2台.tvb",
+   "channel_id": "mytvsuper.mytv.super直播足球2台",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/myTVSUPER直播足球2台.png"
   },
   {
@@ -6187,7 +6187,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BmyTV%20SUPER%5D%20902%20myTV%20SUPER%E7%9B%B4%E6%92%AD%E8%B6%B3%E7%90%833%E5%8F%B0.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BmyTV%20SUPER%5D%20902%20myTV%20SUPER%E7%9B%B4%E6%92%AD%E8%B6%B3%E7%90%833%E5%8F%B0.png",
    "group": "HK-I",
-   "channel_id": "pw.HK.mytv.super直播足球3台.tvb",
+   "channel_id": "mytvsuper.mytv.super直播足球3台",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/myTVSUPER直播足球3台.png"
   },
   {
@@ -6196,7 +6196,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BmyTV%20SUPER%5D%20903%20myTV%20SUPER%E7%9B%B4%E6%92%AD%E8%B6%B3%E7%90%834%E5%8F%B0.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BmyTV%20SUPER%5D%20903%20myTV%20SUPER%E7%9B%B4%E6%92%AD%E8%B6%B3%E7%90%834%E5%8F%B0.png",
    "group": "HK-I",
-   "channel_id": "pw.HK.mytv.super直播足球4台.tvb",
+   "channel_id": "mytvsuper.mytv.super直播足球4台",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/myTVSUPER直播足球4台.png"
   },
   {
@@ -6205,7 +6205,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BmyTV%20SUPER%5D%20904%20myTV%20SUPER%E7%9B%B4%E6%92%AD%E8%B6%B3%E7%90%835%E5%8F%B0.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BmyTV%20SUPER%5D%20904%20myTV%20SUPER%E7%9B%B4%E6%92%AD%E8%B6%B3%E7%90%835%E5%8F%B0.png",
    "group": "HK-I",
-   "channel_id": "pw.HK.mytv.super直播足球5台.tvb",
+   "channel_id": "mytvsuper.mytv.super直播足球5台",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/myTVSUPER直播足球5台.png"
   },
   {
@@ -6214,7 +6214,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BmyTV%20SUPER%5D%20905%20myTV%20SUPER%E7%9B%B4%E6%92%AD%E8%B6%B3%E7%90%836%E5%8F%B0.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BmyTV%20SUPER%5D%20905%20myTV%20SUPER%E7%9B%B4%E6%92%AD%E8%B6%B3%E7%90%836%E5%8F%B0.png",
    "group": "HK-I",
-   "channel_id": "pw.HK.mytv.super直播足球6台.tvb",
+   "channel_id": "mytvsuper.mytv.super直播足球6台",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/myTVSUPER直播足球6台.png"
   },
   {
@@ -6223,7 +6223,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BmyTV%20SUPER%5D%20906%20myTV%20SUPER%E7%9B%B4%E6%92%AD%E8%B6%B3%E7%90%837%E5%8F%B0.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BmyTV%20SUPER%5D%20906%20myTV%20SUPER%E7%9B%B4%E6%92%AD%E8%B6%B3%E7%90%837%E5%8F%B0.png",
    "group": "HK-I",
-   "channel_id": "pw.HK.mytv.super直播足球7台.tvb",
+   "channel_id": "mytvsuper.mytv.super直播足球7台",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/myTVSUPER直播足球7台.png"
   },
   {
@@ -7969,7 +7969,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5Bastro%5D%20522%20FRANCE24%20HD.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5Bastro%5D%20522%20FRANCE24%20HD.png",
    "group": "MY-I",
-   "channel_id": "pw.MY.france24.astro",
+   "channel_id": "astro.289.france24",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/FRANCE24HD.png"
   },
   {
@@ -7987,7 +7987,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5Bastro%5D%20552%20DISCOVERY%20HD.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5Bastro%5D%20552%20DISCOVERY%20HD.png",
    "group": "MY-I",
-   "channel_id": "pw.MY.discovery.channel.astro",
+   "channel_id": "astro.376.discoverychannel",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/DISCOVERYHD.png"
   },
   {
@@ -7996,7 +7996,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5Bastro%5D%20553%20DISCOVERY%20ASIA.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5Bastro%5D%20553%20DISCOVERY%20ASIA.png",
    "group": "MY-I",
-   "channel_id": "pw.MY.discovery.asia.astro",
+   "channel_id": "astro.136.discoveryasia",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/discoveryasia.png"
   },
   {
@@ -8149,7 +8149,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5Bastro%5D%20714%20CI%20HD.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5Bastro%5D%20714%20CI%20HD.png",
    "group": "MY-I",
-   "channel_id": "pw.MY.crime.investigation.astro",
+   "channel_id": "astro.369.crimeandinvestigation",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/CIHD.png"
   },
   {
@@ -8158,7 +8158,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5Bastro%5D%20715%20HGTV%20HD.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5Bastro%5D%20715%20HGTV%20HD.png",
    "group": "MY-I",
-   "channel_id": "pw.MY.hgtv.astro",
+   "channel_id": "pw.MY.hgtv",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/HGTVHD.png"
   },
   {
@@ -8239,7 +8239,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5Bastro%5D%20813%20Astro%20Premier%20League%203.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5Bastro%5D%20813%20Astro%20Premier%20League%203.png",
    "group": "MY-I",
-   "channel_id": "pw.MY.astro.premier.league.3",
+   "channel_id": "astro.538.premierleague3",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/AstroPremierLeague3.png"
   },
   {
@@ -8329,7 +8329,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5Bastro%5D%20831%20Astro%20Golf.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5Bastro%5D%20831%20Astro%20Golf.png",
    "group": "MY-I",
-   "channel_id": "pw.MY.golf.astro",
+   "channel_id": "astro.189.golf",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/AstroGolf.png"
   },
   {
@@ -10574,24 +10574,6 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/eurosport2.png"
   },
   {
-   "name": "[UK-I] 221 Premier Sports 1",
-   "file": "logos/[UK-I] 221 Premier Sports 1.png",
-   "url": "https://ivan8794.github.io/epg-logos/logos/%5BUK-I%5D%20221%20Premier%20Sports%201.png",
-   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BUK-I%5D%20221%20Premier%20Sports%201.png",
-   "group": "UK-I",
-   "channel_id": "pw.UK.premier.sports.1",
-   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/premiersports1.jpg"
-  },
-  {
-   "name": "[UK-I] 222 Premier Sports 2",
-   "file": "logos/[UK-I] 222 Premier Sports 2.png",
-   "url": "https://ivan8794.github.io/epg-logos/logos/%5BUK-I%5D%20222%20Premier%20Sports%202.png",
-   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BUK-I%5D%20222%20Premier%20Sports%202.png",
-   "group": "UK-I",
-   "channel_id": "pw.UK.premier.sports.2",
-   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/premiersports2.png"
-  },
-  {
    "name": "[ITV] 001 ITV1",
    "file": "logos/[ITV] 001 ITV1.png",
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BITV%5D%20001%20ITV1.png",
@@ -10806,51 +10788,6 @@
    "group": "SG",
    "channel_id": "pw.SG.hub.premier.2.b",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/HubPremier2.png"
-  },
-  {
-   "name": "[SG] 501 e-Le",
-   "file": "logos/[SG] 501 e-Le.png",
-   "url": "https://ivan8794.github.io/epg-logos/logos/%5BSG%5D%20501%20e-Le.png",
-   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BSG%5D%20501%20e-Le.png",
-   "group": "SG",
-   "channel_id": "singtel.ele",
-   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/e-Le.png"
-  },
-  {
-   "name": "[SG] 502 Jia Le Channel",
-   "file": "logos/[SG] 502 Jia Le Channel.png",
-   "url": "https://ivan8794.github.io/epg-logos/logos/%5BSG%5D%20502%20Jia%20Le%20Channel.png",
-   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BSG%5D%20502%20Jia%20Le%20Channel.png",
-   "group": "SG",
-   "channel_id": "pw.SG.jia.le.channel.a",
-   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/JiaLeChannel.png"
-  },
-  {
-   "name": "[SG] 503 Ju Le Cool",
-   "file": "logos/[SG] 503 Ju Le Cool.png",
-   "url": "https://ivan8794.github.io/epg-logos/logos/%5BSG%5D%20503%20Ju%20Le%20Cool.png",
-   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BSG%5D%20503%20Ju%20Le%20Cool.png",
-   "group": "SG",
-   "channel_id": "singtel.julecool",
-   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/JuLeCool.png"
-  },
-  {
-   "name": "[SG] 571 CM+",
-   "file": "logos/[SG] 571 CM+.png",
-   "url": "https://ivan8794.github.io/epg-logos/logos/%5BSG%5D%20571%20CM%2B.png",
-   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BSG%5D%20571%20CM%2B.png",
-   "group": "SG",
-   "channel_id": "singtel.cm",
-   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/CMPlus.png"
-  },
-  {
-   "name": "[SG] 585 Celestial Movies(HD)",
-   "file": "logos/[SG] 585 Celestial Movies(HD).png",
-   "url": "https://ivan8794.github.io/epg-logos/logos/%5BSG%5D%20585%20Celestial%20Movies(HD).png",
-   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BSG%5D%20585%20Celestial%20Movies(HD).png",
-   "group": "SG",
-   "channel_id": "charm.starhub.celestialmovies",
-   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/CelestialMovies(HD).png"
   },
   {
    "name": "[SG] 825 Hub E City",
@@ -16917,6 +16854,15 @@
    "group": "Sports-NBA",
    "channel_id": "pw.CA.nba.tv.canada",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/NBATV(APP).png"
+  },
+  {
+   "name": "myTV SUPER 81 翡翠台 4K",
+   "file": "logos/myTV SUPER 81 翡翠台 4K.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/myTV%20SUPER%2081%20%E7%BF%A1%E7%BF%A0%E5%8F%B0%204K.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/myTV%20SUPER%2081%20%E7%BF%A1%E7%BF%A0%E5%8F%B0%204K.png",
+   "group": "4K-UHD",
+   "channel_id": "pw.HK.翡翠台.tvb",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/翡翠台.png"
   },
   {
    "name": "myTV SUPER 403 Love Nature 4K",
