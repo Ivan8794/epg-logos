@@ -1,13 +1,8 @@
 ﻿频道名称（与EPG一致）,缺失原因,EPG里的图标源,分组,频道ID
-[TW-II] 1981 HBLTV1台,EPG 未提供 <icon>,,TW-II,0
-[TW-II] 1982 HBLTV2台,EPG 未提供 <icon>,,TW-II,0
 [TW-II] 2115 麥卡貝綜藝,EPG 未提供 <icon>,,TW-II,charm.hami.麥卡貝綜藝
-[TW-II] 2124 Hami大聯盟1台,EPG 未提供 <icon>,,TW-II,charm.hami.hami大聯盟1台
-[TW-II] 2125 Hami大聯盟2台,EPG 未提供 <icon>,,TW-II,charm.hami.hami大聯盟2台
-[TW-II] 2126 Hami熱播台,EPG 未提供 <icon>,,TW-II,hami.Hami亞運熱播台
-[TW-III] 105 永康情報局,EPG 未提供 <icon>,,TW-III,0
-[TW-III] 106 軍武大觀,EPG 未提供 <icon>,,TW-III,0
-[TW-III] 110 謝龍介直播,EPG 未提供 <icon>,,TW-III,0
+[TW-III] 102 軍武大觀,EPG 未提供 <icon>,,TW-III,0
+[TW-III] 103 永康情報局,EPG 未提供 <icon>,,TW-III,0
+[TW-III] 111 謝龍介直播,EPG 未提供 <icon>,,TW-III,0
 [TW-III] 130 台灣啟示錄,EPG 未提供 <icon>,,TW-III,0
 [TW-III] 145 小宇宙大爆發(健康),EPG 未提供 <icon>,,TW-III,0
 [TW-III] 300 華人創作音樂台,EPG 未提供 <icon>,,TW-III,0
@@ -66,7 +61,7 @@
 648 SAB TV,EPG 未提供 <icon>,,SG-II,pw.SG.sab.tv.a
 670 maa movies,EPG 未提供 <icon>,,SG-II,pw.SG.maa.movies
 690 GMA News TV Intl,EPG 未提供 <icon>,,SG-II,pw.SG.gma.news.tv.a
-693 The Filipino Ch (HD),EPG 未提供 <icon>,,SG-II,pw.SG.the.filipino.ch.a
+693 The Filipino Ch (HD),EPG 未提供 <icon>,,SG-II,pw.SG.the.filipino.channel.a
 694 ABS-CBN News Channel,EPG 未提供 <icon>,,SG-II,pw.SG.abs.cbn.news.channel.a
 107 oktolidays,EPG 未提供 <icon>,,SG-III,0
 107 SPL01,EPG 未提供 <icon>,,SG-III,charm.mewatch.spl01

@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02 05:39:50",
+ "updated": "2026-12-03 10:45:41",
  "timezone": "UTC+8",
  "epg": [
   "https://myeth-epg.github.io/public/epg.a.xml"
  ],
  "base_url": "https://ivan8794.github.io/epg-logos/logos/",
- "count": 1891,
+ "count": 1896,
  "logos": [
   {
    "name": "[TW-I] 01 TAIWAN PLUS+",
@@ -1876,7 +1876,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-I%5D%20121%20%E6%84%9B%E7%88%BE%E9%81%94%E6%97%A5%E9%9F%93%E5%8F%B0.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BTW-I%5D%20121%20%E6%84%9B%E7%88%BE%E9%81%94%E6%97%A5%E9%9F%93%E5%8F%B0.png",
    "group": "TW-I",
-   "channel_id": "hami.EltaJapanKorea",
+   "channel_id": "charm.elta.elta日韓台",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/愛爾達日韓台.png"
   },
   {
@@ -3230,6 +3230,24 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/NHK新聞資訊台.png"
   },
   {
+   "name": "[TW-II] 1981 HBLTV1台",
+   "file": "logos/[TW-II] 1981 HBLTV1台.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-II%5D%201981%20HBLTV1%E5%8F%B0.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BTW-II%5D%201981%20HBLTV1%E5%8F%B0.png",
+   "group": "TW-II",
+   "channel_id": "hami.HBLTV1台",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/HBLTV1台.png"
+  },
+  {
+   "name": "[TW-II] 1982 HBLTV2台",
+   "file": "logos/[TW-II] 1982 HBLTV2台.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-II%5D%201982%20HBLTV2%E5%8F%B0.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BTW-II%5D%201982%20HBLTV2%E5%8F%B0.png",
+   "group": "TW-II",
+   "channel_id": "hami.HBLTV2台",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/HBLTV2台.png"
+  },
+  {
    "name": "[TW-II] 1983 Hami足球1台",
    "file": "logos/[TW-II] 1983 Hami足球1台.png",
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-II%5D%201983%20Hami%E8%B6%B3%E7%90%831%E5%8F%B0.png",
@@ -3352,7 +3370,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-II%5D%202079%20%E6%84%9B%E7%88%BE%E9%81%94%E6%97%A5%E9%9F%93%E5%8F%B0.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BTW-II%5D%202079%20%E6%84%9B%E7%88%BE%E9%81%94%E6%97%A5%E9%9F%93%E5%8F%B0.png",
    "group": "TW-II",
-   "channel_id": "hami.EltaJapanKorea",
+   "channel_id": "charm.elta.elta日韓台",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/愛爾達日韓台.png"
   },
   {
@@ -3455,6 +3473,33 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/靖天中文台.png"
   },
   {
+   "name": "[TW-II] 2124 Hami大聯盟1台",
+   "file": "logos/[TW-II] 2124 Hami大聯盟1台.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-II%5D%202124%20Hami%E5%A4%A7%E8%81%AF%E7%9B%9F1%E5%8F%B0.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BTW-II%5D%202124%20Hami%E5%A4%A7%E8%81%AF%E7%9B%9F1%E5%8F%B0.png",
+   "group": "TW-II",
+   "channel_id": "charm.hami.hami大聯盟1台",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/Hami大联盟1.png"
+  },
+  {
+   "name": "[TW-II] 2125 Hami大聯盟2台",
+   "file": "logos/[TW-II] 2125 Hami大聯盟2台.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-II%5D%202125%20Hami%E5%A4%A7%E8%81%AF%E7%9B%9F2%E5%8F%B0.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BTW-II%5D%202125%20Hami%E5%A4%A7%E8%81%AF%E7%9B%9F2%E5%8F%B0.png",
+   "group": "TW-II",
+   "channel_id": "charm.hami.hami大聯盟2台",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/Hami大联盟2.png"
+  },
+  {
+   "name": "[TW-II] 2126 Hami熱播台",
+   "file": "logos/[TW-II] 2126 Hami熱播台.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-II%5D%202126%20Hami%E7%86%B1%E6%92%AD%E5%8F%B0.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BTW-II%5D%202126%20Hami%E7%86%B1%E6%92%AD%E5%8F%B0.png",
+   "group": "TW-II",
+   "channel_id": "hami.Hami亞運熱播台",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/Hami熱播台.png"
+  },
+  {
    "name": "[TW-II] 2133 寰宇新聞台灣台",
    "file": "logos/[TW-II] 2133 寰宇新聞台灣台.png",
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-II%5D%202133%20%E5%AF%B0%E5%AE%87%E6%96%B0%E8%81%9E%E5%8F%B0%E7%81%A3%E5%8F%B0.png",
@@ -3473,49 +3518,49 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/華視新聞台.png"
   },
   {
-   "name": "[TW-III] 101 寰宇新聞台灣台",
-   "file": "logos/[TW-III] 101 寰宇新聞台灣台.png",
-   "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-III%5D%20101%20%E5%AF%B0%E5%AE%87%E6%96%B0%E8%81%9E%E5%8F%B0%E7%81%A3%E5%8F%B0.png",
-   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BTW-III%5D%20101%20%E5%AF%B0%E5%AE%87%E6%96%B0%E8%81%9E%E5%8F%B0%E7%81%A3%E5%8F%B0.png",
-   "group": "TW-III",
-   "channel_id": "pw.TW.寰宇新聞台灣.mod",
-   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/寰宇新聞台灣台.png"
-  },
-  {
-   "name": "[TW-III] 102 寰宇新聞台",
-   "file": "logos/[TW-III] 102 寰宇新聞台.png",
-   "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-III%5D%20102%20%E5%AF%B0%E5%AE%87%E6%96%B0%E8%81%9E%E5%8F%B0.png",
-   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BTW-III%5D%20102%20%E5%AF%B0%E5%AE%87%E6%96%B0%E8%81%9E%E5%8F%B0.png",
-   "group": "TW-III",
-   "channel_id": "pw.TW.寰宇新聞.mod",
-   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/寰宇新聞台.png"
-  },
-  {
-   "name": "[TW-III] 103 寰宇財經台",
-   "file": "logos/[TW-III] 103 寰宇財經台.png",
-   "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-III%5D%20103%20%E5%AF%B0%E5%AE%87%E8%B2%A1%E7%B6%93%E5%8F%B0.png",
-   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BTW-III%5D%20103%20%E5%AF%B0%E5%AE%87%E8%B2%A1%E7%B6%93%E5%8F%B0.png",
-   "group": "TW-III",
-   "channel_id": "pw.TW.寰宇財經.mod",
-   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/寰宇財經台.png"
-  },
-  {
-   "name": "[TW-III] 104 台視新聞台",
-   "file": "logos/[TW-III] 104 台視新聞台.png",
-   "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-III%5D%20104%20%E5%8F%B0%E8%A6%96%E6%96%B0%E8%81%9E%E5%8F%B0.png",
-   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BTW-III%5D%20104%20%E5%8F%B0%E8%A6%96%E6%96%B0%E8%81%9E%E5%8F%B0.png",
+   "name": "[TW-III] 101 台視新聞台",
+   "file": "logos/[TW-III] 101 台視新聞台.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-III%5D%20101%20%E5%8F%B0%E8%A6%96%E6%96%B0%E8%81%9E%E5%8F%B0.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BTW-III%5D%20101%20%E5%8F%B0%E8%A6%96%E6%96%B0%E8%81%9E%E5%8F%B0.png",
    "group": "TW-III",
    "channel_id": "pw.TW.台視新聞.mod",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/台視新聞台.png"
   },
   {
-   "name": "[TW-III] 107 Smart News台",
-   "file": "logos/[TW-III] 107 Smart News台.png",
-   "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-III%5D%20107%20Smart%20News%E5%8F%B0.png",
-   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BTW-III%5D%20107%20Smart%20News%E5%8F%B0.png",
+   "name": "[TW-III] 104 Smart News台",
+   "file": "logos/[TW-III] 104 Smart News台.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-III%5D%20104%20Smart%20News%E5%8F%B0.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BTW-III%5D%20104%20Smart%20News%E5%8F%B0.png",
    "group": "TW-III",
    "channel_id": "0",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/SmartNews台.png"
+  },
+  {
+   "name": "[TW-III] 105 寰宇新聞台",
+   "file": "logos/[TW-III] 105 寰宇新聞台.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-III%5D%20105%20%E5%AF%B0%E5%AE%87%E6%96%B0%E8%81%9E%E5%8F%B0.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BTW-III%5D%20105%20%E5%AF%B0%E5%AE%87%E6%96%B0%E8%81%9E%E5%8F%B0.png",
+   "group": "TW-III",
+   "channel_id": "pw.TW.寰宇新聞.mod",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/寰宇新聞台.png"
+  },
+  {
+   "name": "[TW-III] 106 寰宇新聞台灣台",
+   "file": "logos/[TW-III] 106 寰宇新聞台灣台.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-III%5D%20106%20%E5%AF%B0%E5%AE%87%E6%96%B0%E8%81%9E%E5%8F%B0%E7%81%A3%E5%8F%B0.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BTW-III%5D%20106%20%E5%AF%B0%E5%AE%87%E6%96%B0%E8%81%9E%E5%8F%B0%E7%81%A3%E5%8F%B0.png",
+   "group": "TW-III",
+   "channel_id": "pw.TW.寰宇新聞台灣.mod",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/寰宇新聞台灣台.png"
+  },
+  {
+   "name": "[TW-III] 107 寰宇財經台",
+   "file": "logos/[TW-III] 107 寰宇財經台.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-III%5D%20107%20%E5%AF%B0%E5%AE%87%E8%B2%A1%E7%B6%93%E5%8F%B0.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BTW-III%5D%20107%20%E5%AF%B0%E5%AE%87%E8%B2%A1%E7%B6%93%E5%8F%B0.png",
+   "group": "TW-III",
+   "channel_id": "pw.TW.寰宇財經.mod",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/寰宇財經台.png"
   },
   {
    "name": "[TW-III] 109 東森購物2台",
@@ -3527,10 +3572,10 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/東森購物2台.png"
   },
   {
-   "name": "[TW-III] 111 CNEX紀實頻道",
-   "file": "logos/[TW-III] 111 CNEX紀實頻道.png",
-   "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-III%5D%20111%20CNEX%E7%B4%80%E5%AF%A6%E9%A0%BB%E9%81%93.png",
-   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BTW-III%5D%20111%20CNEX%E7%B4%80%E5%AF%A6%E9%A0%BB%E9%81%93.png",
+   "name": "[TW-III] 110 CNEX紀實頻道",
+   "file": "logos/[TW-III] 110 CNEX紀實頻道.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-III%5D%20110%20CNEX%E7%B4%80%E5%AF%A6%E9%A0%BB%E9%81%93.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BTW-III%5D%20110%20CNEX%E7%B4%80%E5%AF%A6%E9%A0%BB%E9%81%93.png",
    "group": "TW-III",
    "channel_id": "pw.TW.視納華仁紀實.mod",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/CNEX紀實頻道.png"
@@ -3802,7 +3847,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-III%5D%20410%20%E9%9D%96%E5%A4%A9%E6%98%A0%E7%95%AB%E5%8F%B0.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BTW-III%5D%20410%20%E9%9D%96%E5%A4%A9%E6%98%A0%E7%95%AB%E5%8F%B0.png",
    "group": "TW-III",
-   "channel_id": "homeplus.靖天映畫台",
+   "channel_id": "pw.TW.靖天映畫.mod",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/靖天映畫台.png"
   },
   {
@@ -4918,7 +4963,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/146%20%E9%9D%96%E5%A4%A9%E6%98%A0%E7%95%AB.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/146%20%E9%9D%96%E5%A4%A9%E6%98%A0%E7%95%AB.png",
    "group": "TW-IV",
-   "channel_id": "homeplus.靖天映畫台",
+   "channel_id": "pw.TW.靖天映畫.mod",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/靖天映畫.png"
   },
   {
@@ -5287,7 +5332,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/073%20%E9%9D%96%E5%A4%A9%E6%98%A0%E7%95%AB.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/073%20%E9%9D%96%E5%A4%A9%E6%98%A0%E7%95%AB.png",
    "group": "TW-V",
-   "channel_id": "homeplus.靖天映畫台",
+   "channel_id": "pw.TW.靖天映畫.mod",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/靖天映畫.png"
   },
   {
@@ -10885,7 +10930,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/127%20Sony%20Entertainment%20Television.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/127%20Sony%20Entertainment%20Television.png",
    "group": "SG-I",
-   "channel_id": "pw.SG.sony.entertainment.television.starhubtv",
+   "channel_id": "pw.SG.sony.entertainment.television",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/SonyEntertainmentTelevision.png"
   },
   {
@@ -10903,7 +10948,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/130%20Zee%20Cinema%20HD.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/130%20Zee%20Cinema%20HD.png",
    "group": "SG-I",
-   "channel_id": "pw.SG.zee.cinema.starhubtv",
+   "channel_id": "starhub.zeecinema",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/ZeeCinemaHD.png"
   },
   {
@@ -10948,7 +10993,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/135%20Vijay%20TV%20HD.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/135%20Vijay%20TV%20HD.png",
    "group": "SG-I",
-   "channel_id": "pw.SG.vijay.tv.starhubtv",
+   "channel_id": "pw.SG.vijay.a",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/VijayTVHD.png"
   },
   {
@@ -11011,7 +11056,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/152%20TV5MONDE%20HD.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/152%20TV5MONDE%20HD.png",
    "group": "SG-I",
-   "channel_id": "pw.SG.tvmonde.5.starhubtv",
+   "channel_id": "starhub.tv5monde",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/TV5MONDEHD.png"
   },
   {
@@ -11380,7 +11425,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/427%20Travelxp%20HD.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/427%20Travelxp%20HD.png",
    "group": "SG-I",
-   "channel_id": "pw.SG.travelxp.starhubtv",
+   "channel_id": "starhub.travelxp",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/TravelxpHD.png"
   },
   {
@@ -11407,7 +11452,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/443%20FashionTV%20HD.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/443%20FashionTV%20HD.png",
    "group": "SG-I",
-   "channel_id": "pw.SG.fashiontv.starhubtv",
+   "channel_id": "starhub.fashiontv",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/FashionTVHD.png"
   },
   {
@@ -11587,7 +11632,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/709%20Bloomberg%20Originals.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/709%20Bloomberg%20Originals.png",
    "group": "SG-I",
-   "channel_id": "pw.SG.bloomberg.originals.starhubtv",
+   "channel_id": "pw.SG.bloomberg.television.a",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/BloombergOriginals.png"
   },
   {
@@ -11974,7 +12019,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/172%20Bloomberg%20Originals.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/172%20Bloomberg%20Originals.png",
    "group": "SG-II",
-   "channel_id": "pw.SG.bloomberg.originals.starhubtv",
+   "channel_id": "pw.SG.bloomberg.television.a",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/BloombergOriginals.png"
   },
   {
@@ -12037,7 +12082,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/212%20Global%20Trekker%20(HD).png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/212%20Global%20Trekker%20(HD).png",
    "group": "SG-II",
-   "channel_id": "pw.SG.global.trekker",
+   "channel_id": "singtel.globaltrekker",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/GlobalTrekker(HD).png"
   },
   {
@@ -12568,7 +12613,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/634%20Vijay%20TV%20(HD).png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/634%20Vijay%20TV%20(HD).png",
    "group": "SG-II",
-   "channel_id": "pw.SG.vijay.tv.starhubtv",
+   "channel_id": "pw.SG.vijay.a",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/VijayTV(HD).png"
   },
   {
