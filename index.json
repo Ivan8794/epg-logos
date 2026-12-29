@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28 19:59:00",
+ "updated": "2026-12-29 19:23:40",
  "timezone": "UTC+8",
  "epg": [
   "https://myeth-epg.github.io/public/epg.a.xml"
  ],
  "base_url": "https://ivan8794.github.io/epg-logos/logos/",
- "count": 1933,
+ "count": 2062,
  "logos": [
   {
    "name": "[TW-I] 01 TAIWAN PLUS+",
@@ -4108,7 +4108,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BTW-III%5D%20706%20ARIRANG%20NEWS.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BTW-III%5D%20706%20ARIRANG%20NEWS.png",
    "group": "TW-III",
-   "channel_id": "457392",
+   "channel_id": "pw.TW.arirang.tv.tbc",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/ARIRANGNEWS.png"
   },
   {
@@ -4641,6 +4641,15 @@
    "group": "TW-IV",
    "channel_id": "pw.TW.classica.古典樂.4gtv",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/CLASSICA古典樂.png"
+  },
+  {
+   "name": "088 灣聲線上音樂廳",
+   "file": "logos/088 灣聲線上音樂廳.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/088%20%E7%81%A3%E8%81%B2%E7%B7%9A%E4%B8%8A%E9%9F%B3%E6%A8%82%E5%BB%B3.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/088%20%E7%81%A3%E8%81%B2%E7%B7%9A%E4%B8%8A%E9%9F%B3%E6%A8%82%E5%BB%B3.png",
+   "group": "TW-IV",
+   "channel_id": "charm.4gtv.灣聲線上音樂廳",
+   "source_icon": "https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/4gtv-live088.png"
   },
   {
    "name": "090 東森購物三台",
@@ -5840,6 +5849,15 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/france24.png"
   },
   {
+   "name": "019 亞洲新聞台",
+   "file": "logos/019 亞洲新聞台.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/019%20%E4%BA%9E%E6%B4%B2%E6%96%B0%E8%81%9E%E5%8F%B0.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/019%20%E4%BA%9E%E6%B4%B2%E6%96%B0%E8%81%9E%E5%8F%B0.png",
+   "group": "TW-VI",
+   "channel_id": "myvideo.亞洲新聞台",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/亞洲新聞台.png"
+  },
+  {
    "name": "020 NHK新聞資訊台",
    "file": "logos/020 NHK新聞資訊台.png",
    "url": "https://ivan8794.github.io/epg-logos/logos/020%20NHK%E6%96%B0%E8%81%9E%E8%B3%87%E8%A8%8A%E5%8F%B0.png",
@@ -6002,6 +6020,15 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/民視無線台.png"
   },
   {
+   "name": "038 哈哈台",
+   "file": "logos/038 哈哈台.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/038%20%E5%93%88%E5%93%88%E5%8F%B0.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/038%20%E5%93%88%E5%93%88%E5%8F%B0.png",
+   "group": "TW-VI",
+   "channel_id": "myvideo.哈哈台",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/HahaTai_official_Logo.png"
+  },
+  {
    "name": "039 好消息",
    "file": "logos/039 好消息.png",
    "url": "https://ivan8794.github.io/epg-logos/logos/039%20%E5%A5%BD%E6%B6%88%E6%81%AF.png",
@@ -6009,6 +6036,249 @@
    "group": "TW-VI",
    "channel_id": "myvideo.好消息",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/好消息.png"
+  },
+  {
+   "name": "015 Good TV",
+   "file": "logos/015 Good TV.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/015%20Good%20TV.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/015%20Good%20TV.png",
+   "group": "TW-VII",
+   "channel_id": "pw.TW.好消息.4gtv",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/GOODTV好消息.png"
+  },
+  {
+   "name": "024 MOMO親子台",
+   "file": "logos/024 MOMO親子台.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/024%20MOMO%E8%A6%AA%E5%AD%90%E5%8F%B0.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/024%20MOMO%E8%A6%AA%E5%AD%90%E5%8F%B0.png",
+   "group": "TW-VII",
+   "channel_id": "pw.TW.momo親子台.tbc",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/MOMO親子台.png"
+  },
+  {
+   "name": "042 TVBS 42 歡樂台",
+   "file": "logos/042 TVBS 42 歡樂台.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/042%20TVBS%2042%20%E6%AD%A1%E6%A8%82%E5%8F%B0.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/042%20TVBS%2042%20%E6%AD%A1%E6%A8%82%E5%8F%B0.png",
+   "group": "TW-VII",
+   "channel_id": "pw.TW.tvbs歡樂台.tbc",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/TVBS歡樂台.png"
+  },
+  {
+   "name": "051 東森新聞",
+   "file": "logos/051 東森新聞.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/051%20%E6%9D%B1%E6%A3%AE%E6%96%B0%E8%81%9E.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/051%20%E6%9D%B1%E6%A3%AE%E6%96%B0%E8%81%9E.png",
+   "group": "TW-VII",
+   "channel_id": "pw.TW.東森新聞台.tbc",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/東森新聞.png"
+  },
+  {
+   "name": "053 民視新聞",
+   "file": "logos/053 民視新聞.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/053%20%E6%B0%91%E8%A6%96%E6%96%B0%E8%81%9E.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/053%20%E6%B0%91%E8%A6%96%E6%96%B0%E8%81%9E.png",
+   "group": "TW-VII",
+   "channel_id": "pw.TW.民視新聞台.tbc",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/民視新聞.png"
+  },
+  {
+   "name": "055 TVBS 55 新聞台",
+   "file": "logos/055 TVBS 55 新聞台.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/055%20TVBS%2055%20%E6%96%B0%E8%81%9E%E5%8F%B0.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/055%20TVBS%2055%20%E6%96%B0%E8%81%9E%E5%8F%B0.png",
+   "group": "TW-VII",
+   "channel_id": "pw.TW.tvbs.新聞台.tbc",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/TVBS新聞台.png"
+  },
+  {
+   "name": "056 TVBS 56",
+   "file": "logos/056 TVBS 56.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/056%20TVBS%2056.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/056%20TVBS%2056.png",
+   "group": "TW-VII",
+   "channel_id": "pw.TW.tvbs.tbc",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/TVBSHD.png"
+  },
+  {
+   "name": "057 東森財經",
+   "file": "logos/057 東森財經.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/057%20%E6%9D%B1%E6%A3%AE%E8%B2%A1%E7%B6%93.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/057%20%E6%9D%B1%E6%A3%AE%E8%B2%A1%E7%B6%93.png",
+   "group": "TW-VII",
+   "channel_id": "pw.TW.東森財經新聞台.tbc",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/東森財經新聞.png"
+  },
+  {
+   "name": "058 非凡新聞",
+   "file": "logos/058 非凡新聞.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/058%20%E9%9D%9E%E5%87%A1%E6%96%B0%E8%81%9E.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/058%20%E9%9D%9E%E5%87%A1%E6%96%B0%E8%81%9E.png",
+   "group": "TW-VII",
+   "channel_id": "pw.TW.非凡新聞台.tbc",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/非凡新聞台.png"
+  },
+  {
+   "name": "075 MOMO TV",
+   "file": "logos/075 MOMO TV.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/075%20MOMO%20TV.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/075%20MOMO%20TV.png",
+   "group": "TW-VII",
+   "channel_id": "pw.TW.momo綜合台.tbc",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/MOMO綜合台.png"
+  },
+  {
+   "name": "151 民視第一台",
+   "file": "logos/151 民視第一台.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/151%20%E6%B0%91%E8%A6%96%E7%AC%AC%E4%B8%80%E5%8F%B0.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/151%20%E6%B0%91%E8%A6%96%E7%AC%AC%E4%B8%80%E5%8F%B0.png",
+   "group": "TW-VII",
+   "channel_id": "pw.TW.民視第一台.4gtv",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/民視第一台.png"
+  },
+  {
+   "name": "200 台視新聞",
+   "file": "logos/200 台視新聞.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/200%20%E5%8F%B0%E8%A6%96%E6%96%B0%E8%81%9E.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/200%20%E5%8F%B0%E8%A6%96%E6%96%B0%E8%81%9E.png",
+   "group": "TW-VII",
+   "channel_id": "pw.TW.台視新聞台.tbc",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/台視新聞.png"
+  },
+  {
+   "name": "211 tvN Asia",
+   "file": "logos/211 tvN Asia.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/211%20tvN%20Asia.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/211%20tvN%20Asia.png",
+   "group": "TW-VII",
+   "channel_id": "pw.TW.tvn.tbc",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/tvn.png"
+  },
+  {
+   "name": "212 博斯運動一台",
+   "file": "logos/212 博斯運動一台.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/212%20%E5%8D%9A%E6%96%AF%E9%81%8B%E5%8B%95%E4%B8%80%E5%8F%B0.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/212%20%E5%8D%9A%E6%96%AF%E9%81%8B%E5%8B%95%E4%B8%80%E5%8F%B0.png",
+   "group": "TW-VII",
+   "channel_id": "pw.TW.博斯運動一台.4gtv",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/博斯運動一台.png"
+  },
+  {
+   "name": "216 BBC Earth",
+   "file": "logos/216 BBC Earth.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/216%20BBC%20Earth.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/216%20BBC%20Earth.png",
+   "group": "TW-VII",
+   "channel_id": "pw.TW.bbc.earth.tbc",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/bbcearth.png"
+  },
+  {
+   "name": "217 BBC Lifestyle",
+   "file": "logos/217 BBC Lifestyle.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/217%20BBC%20Lifestyle.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/217%20BBC%20Lifestyle.png",
+   "group": "TW-VII",
+   "channel_id": "pw.TW.bbc.lifestyle.tbc",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/bbclifestyle.png"
+  },
+  {
+   "name": "235 NHK WORLD-JAPAN",
+   "file": "logos/235 NHK WORLD-JAPAN.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/235%20NHK%20WORLD-JAPAN.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/235%20NHK%20WORLD-JAPAN.png",
+   "group": "TW-VII",
+   "channel_id": "pw.TW.nhk.world.japan.4gtv",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/NHKWORLD-JAPAN.png"
+  },
+  {
+   "name": "352 龍華戲劇台",
+   "file": "logos/352 龍華戲劇台.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/352%20%E9%BE%8D%E8%8F%AF%E6%88%B2%E5%8A%87%E5%8F%B0.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/352%20%E9%BE%8D%E8%8F%AF%E6%88%B2%E5%8A%87%E5%8F%B0.png",
+   "group": "TW-VII",
+   "channel_id": "livetvmax.352.龍華戲劇",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/龍華戲劇台.png"
+  },
+  {
+   "name": "353 龍華偶像台",
+   "file": "logos/353 龍華偶像台.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/353%20%E9%BE%8D%E8%8F%AF%E5%81%B6%E5%83%8F%E5%8F%B0.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/353%20%E9%BE%8D%E8%8F%AF%E5%81%B6%E5%83%8F%E5%8F%B0.png",
+   "group": "TW-VII",
+   "channel_id": "livetvmax.353.龍華偶像",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/龍華偶像台.png"
+  },
+  {
+   "name": "373 ROCK Entertainment 搖滾娛樂頻道",
+   "file": "logos/373 ROCK Entertainment 搖滾娛樂頻道.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/373%20ROCK%20Entertainment%20%E6%90%96%E6%BB%BE%E5%A8%9B%E6%A8%82%E9%A0%BB%E9%81%93.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/373%20ROCK%20Entertainment%20%E6%90%96%E6%BB%BE%E5%A8%9B%E6%A8%82%E9%A0%BB%E9%81%93.png",
+   "group": "TW-VII",
+   "channel_id": "pw.TW.rock.entertainment.tbc",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/ROCKEntertainment.png"
+  },
+  {
+   "name": "374 ROCK Action 電影頻道",
+   "file": "logos/374 ROCK Action 電影頻道.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/374%20ROCK%20Action%20%E9%9B%BB%E5%BD%B1%E9%A0%BB%E9%81%93.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/374%20ROCK%20Action%20%E9%9B%BB%E5%BD%B1%E9%A0%BB%E9%81%93.png",
+   "group": "TW-VII",
+   "channel_id": "pw.TW.rock.action.tbc",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/ROCKAction.png"
+  },
+  {
+   "name": "501 BBC News",
+   "file": "logos/501 BBC News.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/501%20BBC%20News.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/501%20BBC%20News.png",
+   "group": "TW-VII",
+   "channel_id": "pw.TW.bbc.news.tbc",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/BBCNEWS.png"
+  },
+  {
+   "name": "508 CNBC Asia",
+   "file": "logos/508 CNBC Asia.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/508%20CNBC%20Asia.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/508%20CNBC%20Asia.png",
+   "group": "TW-VII",
+   "channel_id": "pw.TW.cnbc.asia.財經台.4gtv",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/CNBCAsia財經台.png"
+  },
+  {
+   "name": "901 ROCK Global Trekker",
+   "file": "logos/901 ROCK Global Trekker.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/901%20ROCK%20Global%20Trekker.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/901%20ROCK%20Global%20Trekker.png",
+   "group": "TW-VII",
+   "channel_id": "pw.TW.global.trekker.探索世界.tbc",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/GlobalTrekker.png"
+  },
+  {
+   "name": "902 CNEX",
+   "file": "logos/902 CNEX.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/902%20CNEX.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/902%20CNEX.png",
+   "group": "TW-VII",
+   "channel_id": "pw.TW.視納華仁紀實頻道.4gtv",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/CNEX紀實頻道.png"
+  },
+  {
+   "name": "903 麥哲倫",
+   "file": "logos/903 麥哲倫.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/903%20%E9%BA%A5%E5%93%B2%E5%80%AB.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/903%20%E9%BA%A5%E5%93%B2%E5%80%AB.png",
+   "group": "TW-VII",
+   "channel_id": "hami.Magellan",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/麥哲倫頻道.png"
+  },
+  {
+   "name": "904 ROCK X Stream",
+   "file": "logos/904 ROCK X Stream.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/904%20ROCK%20X%20Stream.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/904%20ROCK%20X%20Stream.png",
+   "group": "TW-VII",
+   "channel_id": "pw.TW.rock.extreme.tbc",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/ROCKXStream.png"
   },
   {
    "name": "[myTV SUPER] 01 SUPER FREE",
@@ -6115,7 +6385,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BmyTV%20SUPER%5D%2018%20myTV%20SUPER%2018%E5%8F%B0.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BmyTV%20SUPER%5D%2018%20myTV%20SUPER%2018%E5%8F%B0.png",
    "group": "HK-I",
-   "channel_id": "mytvsuper.mytv.super.18台",
+   "channel_id": "pw.HK.mytv.super.18台.tvb",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/myTVSUPER18台.png"
   },
   {
@@ -6259,7 +6529,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BmyTV%20SUPER%5D%20100%20SUPER%20Kids%20Channel.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BmyTV%20SUPER%5D%20100%20SUPER%20Kids%20Channel.png",
    "group": "HK-I",
-   "channel_id": "mytvsuper.super.kids.channel",
+   "channel_id": "pw.HK.super.kids.tvb",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/SUPERKidsChannel.png"
   },
   {
@@ -6286,7 +6556,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BmyTV%20SUPER%5D%20105%20Nick%20Jr.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BmyTV%20SUPER%5D%20105%20Nick%20Jr.png",
    "group": "HK-I",
-   "channel_id": "mytvsuper.nick.jr",
+   "channel_id": "pw.HK.nick.jr.tvb",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/nickjr.png"
   },
   {
@@ -7582,7 +7852,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BNBA%5D%2001%20NBA%20TV.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BNBA%5D%2001%20NBA%20TV.png",
    "group": "US",
-   "channel_id": "464912",
+   "channel_id": "pw.US.nba.tv",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/NBATV.png"
   },
   {
@@ -8628,6 +8898,15 @@
    "group": "MY-I",
    "channel_id": "pw.MY.astro.sports.plus.astro",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/AstroSportsPlus.png"
+  },
+  {
+   "name": "[astro] 818 Astro Tennis 2",
+   "file": "logos/[astro] 818 Astro Tennis 2.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/%5Bastro%5D%20818%20Astro%20Tennis%202.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5Bastro%5D%20818%20Astro%20Tennis%202.png",
+   "group": "MY-I",
+   "channel_id": "astro.280.tennis2",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/AstroTennis.png"
   },
   {
    "name": "[astro] 819 Astro Tennis",
@@ -10997,6 +11276,15 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/NBCSportsonPeacock.png"
   },
   {
+   "name": "[US-II] 009 NFL Channel",
+   "file": "logos/[US-II] 009 NFL Channel.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/%5BUS-II%5D%20009%20NFL%20Channel.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BUS-II%5D%20009%20NFL%20Channel.png",
+   "group": "US-II",
+   "channel_id": "charm.sling.nflnetwork",
+   "source_icon": "http://p-img.movetv.com/cms/images/85467d7f42804deea06cfd55c0ee490e26a4f456.png"
+  },
+  {
    "name": "[US-II] 010 GolfPass",
    "file": "logos/[US-II] 010 GolfPass.png",
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BUS-II%5D%20010%20GolfPass.png",
@@ -11373,6 +11661,15 @@
    "group": "SG-I",
    "channel_id": "pw.SG.anc.a",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/ANC.png"
+  },
+  {
+   "name": "144 The Filipino Channel HD",
+   "file": "logos/144 The Filipino Channel HD.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/144%20The%20Filipino%20Channel%20HD.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/144%20The%20Filipino%20Channel%20HD.png",
+   "group": "SG-I",
+   "channel_id": "pw.SG.the.filipino.channel.a",
+   "source_icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tfc-us.png"
   },
   {
    "name": "145 Cinema One Global",
@@ -12410,6 +12707,15 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/BBCEarth(HD).png"
   },
   {
+   "name": "206 C+I (HD)",
+   "file": "logos/206 C+I (HD).png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/206%20C%2BI%20(HD).png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/206%20C%2BI%20(HD).png",
+   "group": "SG-II",
+   "channel_id": "pw.SG.crime.investigation.b",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/CrimePlusInvestigationHD.png"
+  },
+  {
    "name": "208 Animal Planet (HD)",
    "file": "logos/208 Animal Planet (HD).png",
    "url": "https://ivan8794.github.io/epg-logos/logos/208%20Animal%20Planet%20(HD).png",
@@ -12788,6 +13094,15 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/tvNHD(Mandarin).png"
   },
   {
+   "name": "521 ETTV Asia (HD)",
+   "file": "logos/521 ETTV Asia (HD).png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/521%20ETTV%20Asia%20(HD).png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/521%20ETTV%20Asia%20(HD).png",
+   "group": "SG-II",
+   "channel_id": "pw.SG.ettv.asia.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/ETTVASIAHD.png"
+  },
+  {
    "name": "523 KBS World (HD)",
    "file": "logos/523 KBS World (HD).png",
    "url": "https://ivan8794.github.io/epg-logos/logos/523%20KBS%20World%20(HD).png",
@@ -12795,6 +13110,42 @@
    "group": "SG-II",
    "channel_id": "pw.SG.kbs.world.b",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/KBSWorld(HD).png"
+  },
+  {
+   "name": "535 Dragon TV Intl",
+   "file": "logos/535 Dragon TV Intl.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/535%20Dragon%20TV%20Intl.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/535%20Dragon%20TV%20Intl.png",
+   "group": "SG-II",
+   "channel_id": "pw.SG.dragon.tv.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/DragonTV.png"
+  },
+  {
+   "name": "536 Hunan International",
+   "file": "logos/536 Hunan International.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/536%20Hunan%20International.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/536%20Hunan%20International.png",
+   "group": "SG-II",
+   "channel_id": "pw.SG.hunan.international.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/湖南衛視.png"
+  },
+  {
+   "name": "537 BRTV International",
+   "file": "logos/537 BRTV International.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/537%20BRTV%20International.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/537%20BRTV%20International.png",
+   "group": "SG-II",
+   "channel_id": "pw.SG.brtv.international.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/北京衛視.png"
+  },
+  {
+   "name": "538 China Movie Channel",
+   "file": "logos/538 China Movie Channel.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/538%20China%20Movie%20Channel.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/538%20China%20Movie%20Channel.png",
+   "group": "SG-II",
+   "channel_id": "pw.SG.china.movie.channel.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/中國電影頻道.png"
   },
   {
    "name": "547 Phoenix InfoNews",
@@ -12995,6 +13346,15 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/AsianetMovies.png"
   },
   {
+   "name": "644 SET (HINDI)",
+   "file": "logos/644 SET (HINDI).png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/644%20SET%20(HINDI).png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/644%20SET%20(HINDI).png",
+   "group": "SG-II",
+   "channel_id": "pw.SG.set.hindi.a",
+   "source_icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-entertainment-television-in.png"
+  },
+  {
    "name": "646 Zee TV",
    "file": "logos/646 Zee TV.png",
    "url": "https://ivan8794.github.io/epg-logos/logos/646%20Zee%20TV.png",
@@ -13002,6 +13362,15 @@
    "group": "SG-II",
    "channel_id": "pw.SG.zee.tv.a",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/ZeeTV.png"
+  },
+  {
+   "name": "648 SAB TV",
+   "file": "logos/648 SAB TV.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/648%20SAB%20TV.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/648%20SAB%20TV.png",
+   "group": "SG-II",
+   "channel_id": "pw.SG.sab.tv.a",
+   "source_icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-sab-in.png"
   },
   {
    "name": "652 Colors",
@@ -13056,6 +13425,15 @@
    "group": "SG-II",
    "channel_id": "pw.SG.sony.max.a",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/SONYMAX.png"
+  },
+  {
+   "name": "670 maa movies",
+   "file": "logos/670 maa movies.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/670%20maa%20movies.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/670%20maa%20movies.png",
+   "group": "SG-II",
+   "channel_id": "pw.SG.maa.movies",
+   "source_icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-maa-movies-hd-in.png"
   },
   {
    "name": "671 Star Maa",
@@ -13139,6 +13517,24 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/CinemaOneGlobal.png"
   },
   {
+   "name": "693 The Filipino Ch (HD)",
+   "file": "logos/693 The Filipino Ch (HD).png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/693%20The%20Filipino%20Ch%20(HD).png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/693%20The%20Filipino%20Ch%20(HD).png",
+   "group": "SG-II",
+   "channel_id": "pw.SG.the.filipino.channel.a",
+   "source_icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tfc-us.png"
+  },
+  {
+   "name": "694 ABS-CBN News Channel",
+   "file": "logos/694 ABS-CBN News Channel.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/694%20ABS-CBN%20News%20Channel.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/694%20ABS-CBN%20News%20Channel.png",
+   "group": "SG-II",
+   "channel_id": "pw.SG.abs.cbn.news.channel.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/ANC.png"
+  },
+  {
    "name": "101 Channel 5",
    "file": "logos/101 Channel 5.png",
    "url": "https://ivan8794.github.io/epg-logos/logos/101%20Channel%205.png",
@@ -13191,6 +13587,15 @@
    "group": "SG-III",
    "channel_id": "pw.SG.cna.a",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/cna.png"
+  },
+  {
+   "name": "107 oktolidays",
+   "file": "logos/107 oktolidays.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/107%20oktolidays.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/107%20oktolidays.png",
+   "group": "SG-III",
+   "channel_id": "0",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/oktolidays.png"
   },
   {
    "name": "Channel 5",
@@ -13272,6 +13677,114 @@
    "group": "Singapore",
    "channel_id": "pw.SG.cna.a",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/cna.png"
+  },
+  {
+   "name": "107 SPL01",
+   "file": "logos/107 SPL01.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/107%20SPL01.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/107%20SPL01.png",
+   "group": "SG-III",
+   "channel_id": "mewatch.spl01",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/SPL01.png"
+  },
+  {
+   "name": "108 SPL01",
+   "file": "logos/108 SPL01.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/108%20SPL01.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/108%20SPL01.png",
+   "group": "SG-III",
+   "channel_id": "mewatch.spl01",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/SPL01.png"
+  },
+  {
+   "name": "109 SPL01",
+   "file": "logos/109 SPL01.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/109%20SPL01.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/109%20SPL01.png",
+   "group": "SG-III",
+   "channel_id": "mewatch.spl01",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/SPL01.png"
+  },
+  {
+   "name": "110 SPL01",
+   "file": "logos/110 SPL01.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/110%20SPL01.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/110%20SPL01.png",
+   "group": "SG-III",
+   "channel_id": "mewatch.spl01",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/SPL01.png"
+  },
+  {
+   "name": "111 SPL01",
+   "file": "logos/111 SPL01.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/111%20SPL01.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/111%20SPL01.png",
+   "group": "SG-III",
+   "channel_id": "mewatch.spl01",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/SPL01.png"
+  },
+  {
+   "name": "112 SPL01",
+   "file": "logos/112 SPL01.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/112%20SPL01.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/112%20SPL01.png",
+   "group": "SG-III",
+   "channel_id": "mewatch.spl01",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/SPL01.png"
+  },
+  {
+   "name": "108 SPL02",
+   "file": "logos/108 SPL02.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/108%20SPL02.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/108%20SPL02.png",
+   "group": "SG-III",
+   "channel_id": "mewatch.spl02",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/SPL02.png"
+  },
+  {
+   "name": "109 SPL02",
+   "file": "logos/109 SPL02.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/109%20SPL02.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/109%20SPL02.png",
+   "group": "SG-III",
+   "channel_id": "mewatch.spl02",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/SPL02.png"
+  },
+  {
+   "name": "110 SPL02",
+   "file": "logos/110 SPL02.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/110%20SPL02.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/110%20SPL02.png",
+   "group": "SG-III",
+   "channel_id": "mewatch.spl02",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/SPL02.png"
+  },
+  {
+   "name": "111 SPL02",
+   "file": "logos/111 SPL02.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/111%20SPL02.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/111%20SPL02.png",
+   "group": "SG-III",
+   "channel_id": "mewatch.spl02",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/SPL02.png"
+  },
+  {
+   "name": "112 SPL02",
+   "file": "logos/112 SPL02.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/112%20SPL02.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/112%20SPL02.png",
+   "group": "SG-III",
+   "channel_id": "mewatch.spl02",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/SPL02.png"
+  },
+  {
+   "name": "113 SPL02",
+   "file": "logos/113 SPL02.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/113%20SPL02.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/113%20SPL02.png",
+   "group": "SG-III",
+   "channel_id": "mewatch.spl02",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/SPL02.png"
   },
   {
    "name": "108 LIVE 1",
@@ -13418,6 +13931,141 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/LIVE2.png"
   },
   {
+   "name": "109 LIVE 5",
+   "file": "logos/109 LIVE 5.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/109%20LIVE%205.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/109%20LIVE%205.png",
+   "group": "SG-III",
+   "channel_id": "mewatch.live5",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/LIVE%205.png"
+  },
+  {
+   "name": "110 LIVE 5",
+   "file": "logos/110 LIVE 5.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/110%20LIVE%205.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/110%20LIVE%205.png",
+   "group": "SG-III",
+   "channel_id": "mewatch.live5",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/LIVE%205.png"
+  },
+  {
+   "name": "111 LIVE 5",
+   "file": "logos/111 LIVE 5.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/111%20LIVE%205.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/111%20LIVE%205.png",
+   "group": "SG-III",
+   "channel_id": "mewatch.live5",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/LIVE%205.png"
+  },
+  {
+   "name": "112 LIVE 5",
+   "file": "logos/112 LIVE 5.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/112%20LIVE%205.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/112%20LIVE%205.png",
+   "group": "SG-III",
+   "channel_id": "mewatch.live5",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/LIVE%205.png"
+  },
+  {
+   "name": "116 LIVE 5",
+   "file": "logos/116 LIVE 5.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/116%20LIVE%205.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/116%20LIVE%205.png",
+   "group": "SG-III",
+   "channel_id": "mewatch.live5",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/LIVE%205.png"
+  },
+  {
+   "name": "110 LIVE 6",
+   "file": "logos/110 LIVE 6.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/110%20LIVE%206.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/110%20LIVE%206.png",
+   "group": "SG-III",
+   "channel_id": "mewatch.live6",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/LIVE%206.png"
+  },
+  {
+   "name": "111 LIVE 6",
+   "file": "logos/111 LIVE 6.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/111%20LIVE%206.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/111%20LIVE%206.png",
+   "group": "SG-III",
+   "channel_id": "mewatch.live6",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/LIVE%206.png"
+  },
+  {
+   "name": "113 LIVE 6",
+   "file": "logos/113 LIVE 6.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/113%20LIVE%206.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/113%20LIVE%206.png",
+   "group": "SG-III",
+   "channel_id": "mewatch.live6",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/LIVE%206.png"
+  },
+  {
+   "name": "117 LIVE 6",
+   "file": "logos/117 LIVE 6.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/117%20LIVE%206.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/117%20LIVE%206.png",
+   "group": "SG-III",
+   "channel_id": "mewatch.live6",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/LIVE%206.png"
+  },
+  {
+   "name": "112 LIVE 7",
+   "file": "logos/112 LIVE 7.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/112%20LIVE%207.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/112%20LIVE%207.png",
+   "group": "SG-III",
+   "channel_id": "mewatch.live7",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/Live7.png"
+  },
+  {
+   "name": "113 LIVE 8",
+   "file": "logos/113 LIVE 8.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/113%20LIVE%208.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/113%20LIVE%208.png",
+   "group": "SG-III",
+   "channel_id": "mewatch.live8",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/Live8.png"
+  },
+  {
+   "name": "109 MasterChef",
+   "file": "logos/109 MasterChef.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/109%20MasterChef.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/109%20MasterChef.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.masterchef.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/MasterChef.png"
+  },
+  {
+   "name": "110 Deal or No Deal",
+   "file": "logos/110 Deal or No Deal.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/110%20Deal%20or%20No%20Deal.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/110%20Deal%20or%20No%20Deal.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.deal.or.no.deal.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/DealorNoDeal.png"
+  },
+  {
+   "name": "111 Fear Factor",
+   "file": "logos/111 Fear Factor.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/111%20Fear%20Factor.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/111%20Fear%20Factor.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.fear.factor.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/FearFactor.png"
+  },
+  {
+   "name": "112 River Monsters",
+   "file": "logos/112 River Monsters.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/112%20River%20Monsters.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/112%20River%20Monsters.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.river.monsters.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/River%20Monsters.png"
+  },
+  {
    "name": "113 That's 80s",
    "file": "logos/113 That's 80s.png",
    "url": "https://ivan8794.github.io/epg-logos/logos/113%20That's%2080s.png",
@@ -13445,6 +14093,51 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/ThatsRock.png"
   },
   {
+   "name": "116 Action Hollywood",
+   "file": "logos/116 Action Hollywood.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/116%20Action%20Hollywood.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/116%20Action%20Hollywood.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.action.hollywood.movies.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/ActionHollywood.png"
+  },
+  {
+   "name": "117 Filem Mantap",
+   "file": "logos/117 Filem Mantap.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/117%20Filem%20Mantap.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/117%20Filem%20Mantap.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.filem.mantap",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/Filem%20Mantap.png"
+  },
+  {
+   "name": "118 Drama Hebat",
+   "file": "logos/118 Drama Hebat.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/118%20Drama%20Hebat.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/118%20Drama%20Hebat.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.drama.hebat",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/Drama%20Hebat.png"
+  },
+  {
+   "name": "119 Vijay Takkar",
+   "file": "logos/119 Vijay Takkar.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/119%20Vijay%20Takkar.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/119%20Vijay%20Takkar.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.vijay.takkar.a",
+   "source_icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/singapore/vijay-tv-sg.png"
+  },
+  {
+   "name": "120 FIFA+",
+   "file": "logos/120 FIFA+.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/120%20FIFA%2B.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/120%20FIFA%2B.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.fifa.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/FIFA+.png"
+  },
+  {
    "name": "121 W-Sport",
    "file": "logos/121 W-Sport.png",
    "url": "https://ivan8794.github.io/epg-logos/logos/121%20W-Sport.png",
@@ -13461,6 +14154,60 @@
    "group": "SG-III",
    "channel_id": "pw.SG.trace.sport.stars.a",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/TRACESportStars.png"
+  },
+  {
+   "name": "123 Kartoon Channel!",
+   "file": "logos/123 Kartoon Channel!.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/123%20Kartoon%20Channel!.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/123%20Kartoon%20Channel!.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.kartoon.channel.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/KartoonChannel!.png"
+  },
+  {
+   "name": "124 TG Junior",
+   "file": "logos/124 TG Junior.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/124%20TG%20Junior.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/124%20TG%20Junior.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.tg.junior",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/TG%20Junior.png"
+  },
+  {
+   "name": "110 MasterChef",
+   "file": "logos/110 MasterChef.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/110%20MasterChef.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/110%20MasterChef.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.masterchef.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/MasterChef.png"
+  },
+  {
+   "name": "111 Deal or No Deal",
+   "file": "logos/111 Deal or No Deal.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/111%20Deal%20or%20No%20Deal.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/111%20Deal%20or%20No%20Deal.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.deal.or.no.deal.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/DealorNoDeal.png"
+  },
+  {
+   "name": "112 Fear Factor",
+   "file": "logos/112 Fear Factor.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/112%20Fear%20Factor.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/112%20Fear%20Factor.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.fear.factor.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/FearFactor.png"
+  },
+  {
+   "name": "113 River Monsters",
+   "file": "logos/113 River Monsters.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/113%20River%20Monsters.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/113%20River%20Monsters.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.river.monsters.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/River%20Monsters.png"
   },
   {
    "name": "114 That's 80s",
@@ -13490,6 +14237,51 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/ThatsRock.png"
   },
   {
+   "name": "117 Action Hollywood",
+   "file": "logos/117 Action Hollywood.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/117%20Action%20Hollywood.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/117%20Action%20Hollywood.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.action.hollywood.movies.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/ActionHollywood.png"
+  },
+  {
+   "name": "118 Filem Mantap",
+   "file": "logos/118 Filem Mantap.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/118%20Filem%20Mantap.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/118%20Filem%20Mantap.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.filem.mantap",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/Filem%20Mantap.png"
+  },
+  {
+   "name": "119 Drama Hebat",
+   "file": "logos/119 Drama Hebat.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/119%20Drama%20Hebat.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/119%20Drama%20Hebat.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.drama.hebat",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/Drama%20Hebat.png"
+  },
+  {
+   "name": "120 Vijay Takkar",
+   "file": "logos/120 Vijay Takkar.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/120%20Vijay%20Takkar.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/120%20Vijay%20Takkar.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.vijay.takkar.a",
+   "source_icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/singapore/vijay-tv-sg.png"
+  },
+  {
+   "name": "121 FIFA+",
+   "file": "logos/121 FIFA+.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/121%20FIFA%2B.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/121%20FIFA%2B.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.fifa.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/FIFA+.png"
+  },
+  {
    "name": "122 W-Sport",
    "file": "logos/122 W-Sport.png",
    "url": "https://ivan8794.github.io/epg-logos/logos/122%20W-Sport.png",
@@ -13506,6 +14298,24 @@
    "group": "SG-III",
    "channel_id": "pw.SG.trace.sport.stars.a",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/TRACESportStars.png"
+  },
+  {
+   "name": "124 Kartoon Channel!",
+   "file": "logos/124 Kartoon Channel!.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/124%20Kartoon%20Channel!.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/124%20Kartoon%20Channel!.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.kartoon.channel.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/KartoonChannel!.png"
+  },
+  {
+   "name": "125 TG Junior",
+   "file": "logos/125 TG Junior.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/125%20TG%20Junior.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/125%20TG%20Junior.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.tg.junior",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/TG%20Junior.png"
   },
   {
    "name": "111 MasterChef",
@@ -13533,6 +14343,15 @@
    "group": "SG-III",
    "channel_id": "pw.SG.fear.factor.a",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/FearFactor.png"
+  },
+  {
+   "name": "114 River Monsters",
+   "file": "logos/114 River Monsters.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/114%20River%20Monsters.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/114%20River%20Monsters.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.river.monsters.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/River%20Monsters.png"
   },
   {
    "name": "115 That's 80s",
@@ -13571,6 +14390,42 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/ActionHollywood.png"
   },
   {
+   "name": "119 Filem Mantap",
+   "file": "logos/119 Filem Mantap.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/119%20Filem%20Mantap.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/119%20Filem%20Mantap.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.filem.mantap",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/Filem%20Mantap.png"
+  },
+  {
+   "name": "120 Drama Hebat",
+   "file": "logos/120 Drama Hebat.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/120%20Drama%20Hebat.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/120%20Drama%20Hebat.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.drama.hebat",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/Drama%20Hebat.png"
+  },
+  {
+   "name": "121 Vijay Takkar",
+   "file": "logos/121 Vijay Takkar.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/121%20Vijay%20Takkar.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/121%20Vijay%20Takkar.png",
+   "group": "SG-III",
+   "channel_id": "mewatch.vijaytakkar",
+   "source_icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/singapore/vijay-tv-sg.png"
+  },
+  {
+   "name": "122 FIFA+",
+   "file": "logos/122 FIFA+.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/122%20FIFA%2B.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/122%20FIFA%2B.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.fifa.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/FIFA+.png"
+  },
+  {
    "name": "123 W-Sport",
    "file": "logos/123 W-Sport.png",
    "url": "https://ivan8794.github.io/epg-logos/logos/123%20W-Sport.png",
@@ -13598,6 +14453,15 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/KartoonChannel!.png"
   },
   {
+   "name": "126 TG Junior",
+   "file": "logos/126 TG Junior.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/126%20TG%20Junior.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/126%20TG%20Junior.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.tg.junior",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/TG%20Junior.png"
+  },
+  {
    "name": "112 MasterChef",
    "file": "logos/112 MasterChef.png",
    "url": "https://ivan8794.github.io/epg-logos/logos/112%20MasterChef.png",
@@ -13623,6 +14487,15 @@
    "group": "SG-III",
    "channel_id": "pw.SG.fear.factor.a",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/FearFactor.png"
+  },
+  {
+   "name": "115 River Monsters",
+   "file": "logos/115 River Monsters.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/115%20River%20Monsters.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/115%20River%20Monsters.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.river.monsters.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/River%20Monsters.png"
   },
   {
    "name": "116 That's 80s",
@@ -13661,6 +14534,42 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/ActionHollywood.png"
   },
   {
+   "name": "120 Filem Mantap",
+   "file": "logos/120 Filem Mantap.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/120%20Filem%20Mantap.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/120%20Filem%20Mantap.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.filem.mantap",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/Filem%20Mantap.png"
+  },
+  {
+   "name": "121 Drama Hebat",
+   "file": "logos/121 Drama Hebat.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/121%20Drama%20Hebat.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/121%20Drama%20Hebat.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.drama.hebat",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/Drama%20Hebat.png"
+  },
+  {
+   "name": "122 Vijay Takkar",
+   "file": "logos/122 Vijay Takkar.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/122%20Vijay%20Takkar.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/122%20Vijay%20Takkar.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.vijay.takkar.a",
+   "source_icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/singapore/vijay-tv-sg.png"
+  },
+  {
+   "name": "123 FIFA+",
+   "file": "logos/123 FIFA+.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/123%20FIFA%2B.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/123%20FIFA%2B.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.fifa.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/FIFA+.png"
+  },
+  {
    "name": "124 W-Sport",
    "file": "logos/124 W-Sport.png",
    "url": "https://ivan8794.github.io/epg-logos/logos/124%20W-Sport.png",
@@ -13688,6 +14597,15 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/KartoonChannel!.png"
   },
   {
+   "name": "127 TG Junior",
+   "file": "logos/127 TG Junior.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/127%20TG%20Junior.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/127%20TG%20Junior.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.tg.junior",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/TG%20Junior.png"
+  },
+  {
    "name": "114 MasterChef",
    "file": "logos/114 MasterChef.png",
    "url": "https://ivan8794.github.io/epg-logos/logos/114%20MasterChef.png",
@@ -13713,6 +14631,15 @@
    "group": "SG-III",
    "channel_id": "pw.SG.fear.factor.a",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/FearFactor.png"
+  },
+  {
+   "name": "117 River Monsters",
+   "file": "logos/117 River Monsters.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/117%20River%20Monsters.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/117%20River%20Monsters.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.river.monsters.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/River%20Monsters.png"
   },
   {
    "name": "118 That's 80s",
@@ -13751,6 +14678,42 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/ActionHollywood.png"
   },
   {
+   "name": "122 Filem Mantap",
+   "file": "logos/122 Filem Mantap.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/122%20Filem%20Mantap.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/122%20Filem%20Mantap.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.filem.mantap",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/Filem%20Mantap.png"
+  },
+  {
+   "name": "123 Drama Hebat",
+   "file": "logos/123 Drama Hebat.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/123%20Drama%20Hebat.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/123%20Drama%20Hebat.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.drama.hebat",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/Drama%20Hebat.png"
+  },
+  {
+   "name": "124 Vijay Takkar",
+   "file": "logos/124 Vijay Takkar.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/124%20Vijay%20Takkar.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/124%20Vijay%20Takkar.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.vijay.takkar.a",
+   "source_icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/singapore/vijay-tv-sg.png"
+  },
+  {
+   "name": "125 FIFA+",
+   "file": "logos/125 FIFA+.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/125%20FIFA%2B.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/125%20FIFA%2B.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.fifa.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/FIFA+.png"
+  },
+  {
    "name": "126 W-Sport",
    "file": "logos/126 W-Sport.png",
    "url": "https://ivan8794.github.io/epg-logos/logos/126%20W-Sport.png",
@@ -13778,6 +14741,15 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/KartoonChannel!.png"
   },
   {
+   "name": "129 TG Junior",
+   "file": "logos/129 TG Junior.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/129%20TG%20Junior.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/129%20TG%20Junior.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.tg.junior",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/TG%20Junior.png"
+  },
+  {
    "name": "115 MasterChef",
    "file": "logos/115 MasterChef.png",
    "url": "https://ivan8794.github.io/epg-logos/logos/115%20MasterChef.png",
@@ -13803,6 +14775,15 @@
    "group": "SG-III",
    "channel_id": "pw.SG.fear.factor.a",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/FearFactor.png"
+  },
+  {
+   "name": "118 River Monsters",
+   "file": "logos/118 River Monsters.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/118%20River%20Monsters.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/118%20River%20Monsters.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.river.monsters.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/River%20Monsters.png"
   },
   {
    "name": "119 That's 80s",
@@ -13841,6 +14822,42 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/ActionHollywood.png"
   },
   {
+   "name": "123 Filem Mantap",
+   "file": "logos/123 Filem Mantap.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/123%20Filem%20Mantap.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/123%20Filem%20Mantap.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.filem.mantap",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/Filem%20Mantap.png"
+  },
+  {
+   "name": "124 Drama Hebat",
+   "file": "logos/124 Drama Hebat.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/124%20Drama%20Hebat.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/124%20Drama%20Hebat.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.drama.hebat",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/Drama%20Hebat.png"
+  },
+  {
+   "name": "125 Vijay Takkar",
+   "file": "logos/125 Vijay Takkar.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/125%20Vijay%20Takkar.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/125%20Vijay%20Takkar.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.vijay.takkar.a",
+   "source_icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/singapore/vijay-tv-sg.png"
+  },
+  {
+   "name": "126 FIFA+",
+   "file": "logos/126 FIFA+.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/126%20FIFA%2B.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/126%20FIFA%2B.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.fifa.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/FIFA+.png"
+  },
+  {
    "name": "127 W-Sport",
    "file": "logos/127 W-Sport.png",
    "url": "https://ivan8794.github.io/epg-logos/logos/127%20W-Sport.png",
@@ -13868,6 +14885,15 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/KartoonChannel!.png"
   },
   {
+   "name": "130 TG Junior",
+   "file": "logos/130 TG Junior.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/130%20TG%20Junior.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/130%20TG%20Junior.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.tg.junior",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/TG%20Junior.png"
+  },
+  {
    "name": "116 MasterChef",
    "file": "logos/116 MasterChef.png",
    "url": "https://ivan8794.github.io/epg-logos/logos/116%20MasterChef.png",
@@ -13893,6 +14919,15 @@
    "group": "SG-III",
    "channel_id": "pw.SG.fear.factor.a",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/FearFactor.png"
+  },
+  {
+   "name": "119 River Monsters",
+   "file": "logos/119 River Monsters.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/119%20River%20Monsters.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/119%20River%20Monsters.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.river.monsters.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/River%20Monsters.png"
   },
   {
    "name": "120 That's 80s",
@@ -13931,6 +14966,42 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/ActionHollywood.png"
   },
   {
+   "name": "124 Filem Mantap",
+   "file": "logos/124 Filem Mantap.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/124%20Filem%20Mantap.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/124%20Filem%20Mantap.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.filem.mantap",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/Filem%20Mantap.png"
+  },
+  {
+   "name": "125 Drama Hebat",
+   "file": "logos/125 Drama Hebat.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/125%20Drama%20Hebat.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/125%20Drama%20Hebat.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.drama.hebat",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/Drama%20Hebat.png"
+  },
+  {
+   "name": "126 Vijay Takkar",
+   "file": "logos/126 Vijay Takkar.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/126%20Vijay%20Takkar.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/126%20Vijay%20Takkar.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.vijay.takkar.a",
+   "source_icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/singapore/vijay-tv-sg.png"
+  },
+  {
+   "name": "127 FIFA+",
+   "file": "logos/127 FIFA+.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/127%20FIFA%2B.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/127%20FIFA%2B.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.fifa.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/FIFA+.png"
+  },
+  {
    "name": "128 W-Sport",
    "file": "logos/128 W-Sport.png",
    "url": "https://ivan8794.github.io/epg-logos/logos/128%20W-Sport.png",
@@ -13958,6 +15029,15 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/KartoonChannel!.png"
   },
   {
+   "name": "131 TG Junior",
+   "file": "logos/131 TG Junior.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/131%20TG%20Junior.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/131%20TG%20Junior.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.tg.junior",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/TG%20Junior.png"
+  },
+  {
    "name": "118 MasterChef",
    "file": "logos/118 MasterChef.png",
    "url": "https://ivan8794.github.io/epg-logos/logos/118%20MasterChef.png",
@@ -13983,6 +15063,15 @@
    "group": "SG-III",
    "channel_id": "pw.SG.fear.factor.a",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/FearFactor.png"
+  },
+  {
+   "name": "121 River Monsters",
+   "file": "logos/121 River Monsters.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/121%20River%20Monsters.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/121%20River%20Monsters.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.river.monsters.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/River%20Monsters.png"
   },
   {
    "name": "122 That's 80s",
@@ -14021,6 +15110,42 @@
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/ActionHollywood.png"
   },
   {
+   "name": "126 Filem Mantap",
+   "file": "logos/126 Filem Mantap.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/126%20Filem%20Mantap.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/126%20Filem%20Mantap.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.filem.mantap",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/Filem%20Mantap.png"
+  },
+  {
+   "name": "127 Drama Hebat",
+   "file": "logos/127 Drama Hebat.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/127%20Drama%20Hebat.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/127%20Drama%20Hebat.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.drama.hebat",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/Drama%20Hebat.png"
+  },
+  {
+   "name": "128 Vijay Takkar",
+   "file": "logos/128 Vijay Takkar.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/128%20Vijay%20Takkar.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/128%20Vijay%20Takkar.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.vijay.takkar.a",
+   "source_icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/singapore/vijay-tv-sg.png"
+  },
+  {
+   "name": "129 FIFA+",
+   "file": "logos/129 FIFA+.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/129%20FIFA%2B.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/129%20FIFA%2B.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.fifa.a",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/FIFA+.png"
+  },
+  {
    "name": "130 W-Sport",
    "file": "logos/130 W-Sport.png",
    "url": "https://ivan8794.github.io/epg-logos/logos/130%20W-Sport.png",
@@ -14046,6 +15171,15 @@
    "group": "SG-III",
    "channel_id": "pw.SG.kartoon.channel.a",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/KartoonChannel!.png"
+  },
+  {
+   "name": "133 TG Junior",
+   "file": "logos/133 TG Junior.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/133%20TG%20Junior.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/133%20TG%20Junior.png",
+   "group": "SG-III",
+   "channel_id": "pw.SG.tg.junior",
+   "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/TG%20Junior.png"
   },
   {
    "name": "[FASTWAY] SONY AATH",
@@ -15475,7 +16609,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BAmerica%5D%2001%20MLB%20Network.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BAmerica%5D%2001%20MLB%20Network.png",
    "group": "US",
-   "channel_id": "465239",
+   "channel_id": "pw.US.mlb.network",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/MLBNetwork.png"
   },
   {
@@ -15484,7 +16618,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BAmerica%5D%2003%20ESPN.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BAmerica%5D%2003%20ESPN.png",
    "group": "US",
-   "channel_id": "465198",
+   "channel_id": "pw.US.espn",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/espn.png"
   },
   {
@@ -15493,7 +16627,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BAmerica%5D%2004%20ESPN%202.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BAmerica%5D%2004%20ESPN%202.png",
    "group": "US",
-   "channel_id": "465373",
+   "channel_id": "pw.US.espn2",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/espn2.png"
   },
   {
@@ -15502,7 +16636,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BAmerica%5D%2005%20ESPN%20U.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BAmerica%5D%2005%20ESPN%20U.png",
    "group": "US",
-   "channel_id": "465108",
+   "channel_id": "pw.US.espnu",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/ESPNU.png"
   },
   {
@@ -15511,7 +16645,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BAmerica%5D%2006%20ESPNews.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BAmerica%5D%2006%20ESPNews.png",
    "group": "US",
-   "channel_id": "465410",
+   "channel_id": "pw.US.espnews",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/ESPNews.png"
   },
   {
@@ -15520,7 +16654,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BAmerica%5D%2007%20ESPN%20Deportes.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BAmerica%5D%2007%20ESPN%20Deportes.png",
    "group": "US",
-   "channel_id": "464949",
+   "channel_id": "pw.US.espn.deportes",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/ESPNDeportes.png"
   },
   {
@@ -15529,7 +16663,7 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BAmerica%5D%2008%20SEC%20Network.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BAmerica%5D%2008%20SEC%20Network.png",
    "group": "US",
-   "channel_id": "465266",
+   "channel_id": "pw.US.sec.network",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/SECNetwork.png"
   },
   {
@@ -15538,8 +16672,35 @@
    "url": "https://ivan8794.github.io/epg-logos/logos/%5BAmerica%5D%2009%20ACCN.png",
    "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BAmerica%5D%2009%20ACCN.png",
    "group": "US",
-   "channel_id": "464879",
+   "channel_id": "pw.US.acc.network",
    "source_icon": "https://raw.githubusercontent.com/myeth-epg/icon/main/ACCN.png"
+  },
+  {
+   "name": "[America] 201 東森中国台",
+   "file": "logos/[America] 201 東森中国台.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/%5BAmerica%5D%20201%20%E6%9D%B1%E6%A3%AE%E4%B8%AD%E5%9B%BD%E5%8F%B0.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BAmerica%5D%20201%20%E6%9D%B1%E6%A3%AE%E4%B8%AD%E5%9B%BD%E5%8F%B0.png",
+   "group": "US",
+   "channel_id": "charm.sling.etchina",
+   "source_icon": "http://p-img.movetv.com/cms/images/a22e0398c84721c2d806fd62953aa5c0b2ee32a9.png"
+  },
+  {
+   "name": "[America] 210 東森美洲衛視",
+   "file": "logos/[America] 210 東森美洲衛視.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/%5BAmerica%5D%20210%20%E6%9D%B1%E6%A3%AE%E7%BE%8E%E6%B4%B2%E8%A1%9B%E8%A6%96.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BAmerica%5D%20210%20%E6%9D%B1%E6%A3%AE%E7%BE%8E%E6%B4%B2%E8%A1%9B%E8%A6%96.png",
+   "group": "US",
+   "channel_id": "charm.sling.etglobal",
+   "source_icon": "http://p-img.movetv.com/cms/images/6b72af9dc5d9514c7c0085f2be9cb90de490f4bb.png"
+  },
+  {
+   "name": "[America] 212 東森美洲台",
+   "file": "logos/[America] 212 東森美洲台.png",
+   "url": "https://ivan8794.github.io/epg-logos/logos/%5BAmerica%5D%20212%20%E6%9D%B1%E6%A3%AE%E7%BE%8E%E6%B4%B2%E5%8F%B0.png",
+   "raw_url": "https://raw.githubusercontent.com/Ivan8794/epg-logos/main/logos/%5BAmerica%5D%20212%20%E6%9D%B1%E6%A3%AE%E7%BE%8E%E6%B4%B2%E5%8F%B0.png",
+   "group": "US",
+   "channel_id": "charm.sling.etnews",
+   "source_icon": "http://p-img.movetv.com/cms/images/a752c2478ed84d8b7923c6350816dc18b55519d1.png"
   },
   {
    "name": "[Peacock] 02 NBC NEWS NOW",
